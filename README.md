@@ -2,6 +2,8 @@
 
 An unofficial, open-source departure board for Prague Integrated Transport (PID), built in Rust and WebAssembly for the Braiins Deck using the official Braiins WASM SDK and the Golemio public transport API.
 
+![PID Departures on Braiins Deck](assets/pid-departures-preview.png)
+
 **Current version: 0.1.6** · [Český návod](docs/README.cs.md) · [Changelog](CHANGELOG.md)
 
 ## Download and installation
@@ -35,7 +37,7 @@ All text fields are optional and initially empty. Enter at least one valid stop 
 | Deck field | Meaning | Example |
 |---|---|---|
 | Nadpis | Optional title, otherwise derived from stops | |
-| Zastávky | Exact stop names | Vozovna Žižkov |
+| Zastávky | Exact stop names | Florenc |
 | CIS ID | Station/node ID; highest priority | 62901 |
 | GTFS ID | Platform-specific stop ID | U837Z1P |
 | Linky | Exact line identifiers (case-insensitive) | 9; 11 |
