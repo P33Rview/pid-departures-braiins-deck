@@ -1,0 +1,7 @@
+/target/
+**/target/
+.env
+.env.*
+*.log
+*.tmp
+/PID-Departures-*.nar

@@ -1,0 +1,76 @@
+{
+  "$schema": "../../bmc-widget-manifest/manifest.schema.json",
+  "uid": "03f7c5de-6d34-4d87-936c-8e5872675ab2",
+  "version": "0.1.6",
+  "name": "PID Departures",
+  "description": "Domácí odjezdová tabule PID",
+  "author": {
+    "name": "PID Departures project"
+  },
+  "binary": "bin/pid-departures",
+  "icon": "assets/icon.svg",
+  "category": "utility",
+  "supported_viewports": [
+    {
+      "type": "rectangular",
+      "min_width": 1280,
+      "max_width": 1280,
+      "min_height": 480,
+      "max_height": 480
+    }
+  ],
+  "config_help": "Stačí vyplnit jeden výběr zastávek: CIS ID, GTFS ID nebo název (v tomto pořadí). Ostatní pole mohou zůstat prázdná. Více hodnot oddělte středníkem. API klíč patří do účtů.",
+  "params": {
+    "title": {
+      "name": "Nadpis",
+      "description": "Vlastní název tabule; prázdný = výběr zastávek",
+      "type": "string",
+      "optional": true
+    },
+    "stops": {
+      "name": "Zastávky",
+      "description": "Přesné názvy, oddělené středníkem",
+      "type": "string",
+      "optional": true
+    },
+    "cis_ids": {
+      "name": "CIS ID",
+      "description": "Např. 62901. Více hodnot oddělte středníkem. Má přednost před GTFS ID i názvem.",
+      "type": "string",
+      "optional": true
+    },
+    "stop_ids": {
+      "name": "GTFS ID",
+      "description": "Volitelné; přednost před názvem, pokud není CIS ID. Oddělit středníkem.",
+      "type": "string",
+      "optional": true
+    },
+    "lines": {
+      "name": "Linky",
+      "description": "Přesná označení linek; např. 22; A. Prázdné = všechny",
+      "type": "string",
+      "optional": true
+    },
+    "directions": {
+      "name": "Směry",
+      "description": "Části názvů cílových zastávek; např. Bílá Hora; Motol. Prázdné = všechny",
+      "type": "string",
+      "optional": true
+    },
+    "demo": {
+      "name": "Demo režim",
+      "description": "Fiktivní odjezdy bez síťových požadavků a bez filtrů.",
+      "type": "boolean",
+      "default_value": false,
+      "optional": false
+    }
+  },
+  "credentials": {
+    "golemio": {
+      "type": "generic-token",
+      "label": "Golemio API",
+      "description": "Token z api.golemio.cz/api-keys",
+      "required": true
+    }
+  }
+}
